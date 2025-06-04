@@ -4,11 +4,11 @@
 
 These are the steps the application is taking in order to setup the required Tizen tools
 
-When opening the application for the first time (without Tizen Studio present) it will notify you.
+When opening the application for the first time (without Tizen Studio present) it will notify you.  
 ![image](https://github.com/user-attachments/assets/1b2bbc13-6a30-456b-9974-d9e49a2aa56a)  
-Pressing Yes will install the required Tizen tooling, pressing No will close the application
+Pressing Yes will install the required Tizen tooling, pressing No will close the application!
 
-After you've pressed Yes a new window wil open, showing Installing Tizen CLI...
+After you've pressed Yes a new window wil open, showing Installing Tizen CLI...  
 ![image](https://github.com/user-attachments/assets/912a6824-d904-4588-8bbd-54e36313f2e5)  
 
 Please wait until the actual Tizen installer is opened and executed, this can take a while;
@@ -29,7 +29,3 @@ Again please wait for the process to finish.
 
 
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
