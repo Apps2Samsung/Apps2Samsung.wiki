@@ -23,8 +23,8 @@ This wiki provides everything you need to get started with **Samsung2Jellyfin** 
 
 ## 🛡️ Badges
 
-![Build Status](https://github.com/PatrickSt1991/Samsung2Jellyfin/actions/workflows/build.yml/badge.svg)
-![Latest Release](https://img.shields.io/github/v/release/PatrickSt1991/Samsung2Jellyfin)
+![Latest Stable](https://img.shields.io/github/v/release/PatrickSt1991/Samsung-Jellyfin-Installer?label=stable)  
+![Latest Beta](https://img.shields.io/github/v/release/PatrickSt1991/Samsung-Jellyfin-Installer?include_prereleases&label=beta)
 
 ---
 
