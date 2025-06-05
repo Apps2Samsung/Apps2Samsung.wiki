@@ -29,7 +29,7 @@ Again please wait for the process to finish.
 
 If for any reason the Certificate Manager or add-on won't install through Package Manager, the first step is to check if the SDK is enabled.  
 Go to `%LocalAppData%\Programs\TizenStudioCli\package-manager` and open up `package-manager.exe`
-It will look something like this 
+It will look something like this.  
 ![image](https://github.com/user-attachments/assets/9da900f4-b56e-431b-b60b-135bf61cd481)  
 _Click the gear ⚙️ icon on the upper right_
 
