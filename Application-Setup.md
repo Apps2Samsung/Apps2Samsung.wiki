@@ -1,6 +1,4 @@
-# Setup & FAQ
-
-## 🚀 Setup (Application Process)
+# 🚀 Setup (Application Process)
 
 These are the steps the application is taking in order to setup the required Tizen tools
 
