@@ -16,7 +16,7 @@ This wiki provides everything you need to get started with **Samsung2Jellyfin** 
 
 ## 📚 Documentation
 
-- 🔧 [Installation Guide](./Application-Setup.md)  
+- 🔧 [Installation Guide](./Application-Setup)  
 - ❓ [FAQ](./FAQ.md)
 
 ---
