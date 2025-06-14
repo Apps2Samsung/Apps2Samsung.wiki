@@ -33,4 +33,16 @@ Yes, If the application is able to find the existing certificates and it's not e
 
 ### ⛖ Only Jellyfin?
 
-While the application is created with Jellyfin in mind it is possible to side load different WGT files, check out the [Settings page](https://github.com/PatrickSt1991/Samsung-Jellyfin-Installer?tab=readme-ov-file#%EF%B8%8F-settings)
+While the application is created with Jellyfin in mind it is possible to side load different WGT files, check out the [Settings page](https://github.com/PatrickSt1991/Samsung-Jellyfin-Installer?tab=readme-ov-file#%EF%B8%8F-settings)  
+
+---
+
+### 🧭 How to Enable Developer Mode on Your TV
+
+1. Press the **Home** or **Smart Hub** button on your remote  
+2. Go to **Apps**  
+3. Enter **12345** using your remote  
+4. In the Developer Mode popup:
+   - Toggle **Developer Mode ON**
+   - Enter your PC’s local IP address (find it using `ipconfig /all`)
+5. Restart the TV
