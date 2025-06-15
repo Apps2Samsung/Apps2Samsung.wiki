@@ -20,7 +20,7 @@ If the problem persists, refer to the installation guide or contact support.
 ### 🔐 Do I need a Samsung developer account?
 
 Yes, if you're installing on a Samsung Tizen TV with Tizen 7 or up in developer mode.  
-You can sign up [here](https://developer.samsung.com/).
+You can sign up [here](https://v3.account.samsung.com/dashboard/intro).
 
 ---
 
