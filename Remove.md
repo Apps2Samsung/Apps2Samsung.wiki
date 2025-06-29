@@ -10,7 +10,7 @@
 📁 `%LocalAppData%\SamsungJellyfinInstaller`   
 ➡️ _Folder used for downloading WGT files._
 
-📁 `%USERPROFILE%\.tizen`
+📁 `%USERPROFILE%\.tizen`   
 ➡️ _User-specific Tizen configuration and certificate profiles._
 
 🧼 After removing these folders, the Tizen CLI and all related components will be fully removed from your system.
