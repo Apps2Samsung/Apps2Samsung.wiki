@@ -46,3 +46,5 @@ While the application is created with Jellyfin in mind it is possible to side lo
    - Toggle **Developer Mode ON**
    - Enter your PC’s local IP address (find it using `ipconfig /all`)
 5. Restart the TV
+> In some cases, the SDB port remains closed until you completely power off the TV — unplug it from the socket, wait 10 seconds, and then plug it back in.
+
