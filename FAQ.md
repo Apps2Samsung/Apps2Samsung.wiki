@@ -13,7 +13,15 @@ This error usually occurs when the TV is not properly detected during the instal
 3. **Verify developer mode is enabled.**
 4. **Verify the developer mode settings, Host IP needs to match your PC local ip.** 
 
-If the problem persists, refer to the installation guide or contact support.
+
+### ❌ Installation failed: Author certificate not match
+
+This error usually occurs when there is already a Jellyfin app installed on the TV. Try the following steps:
+
+1. **Find the Jellyfin App op the TV**
+2. **Highlight the Jellyfin app**
+3. **Press and hold the enter button, until the menu appears**
+4. **Remove / Delete the app from your TV**
 
 ---
 
