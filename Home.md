@@ -36,4 +36,9 @@ Found a bug or have an idea for improvement? Open an [issue](../../issues) or [p
 
 ---
 
+## ❤️ Support
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/M4M71JOT9R)
+
+---
+
 Thank you for using Samsung2Jellyfin 💙
