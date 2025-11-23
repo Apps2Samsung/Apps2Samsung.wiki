@@ -4,6 +4,13 @@ Welcome to the FAQ section! Below you'll find answers to common questions.
 
 ---
 
+### ❌ Response status code does not indicate success: 403 (rate limit exceeded)
+This are Github rate limits. Try the following:
+
+Wait 15-30 minutes before attempting to generate certificates again
+Avoid repeatedly retrying - this will only extend the rate limit period
+If the issue persists after waiting, try again the next day
+
 ### ❌ Installation failed: TV Name could not be found
 
 This error usually occurs when the TV is not properly detected during the installation process. Try the following steps:
