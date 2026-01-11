@@ -54,12 +54,27 @@ While the application is created with Jellyfin in mind it is possible to side lo
 
 ### 🧭 How to Enable Developer Mode on Your TV
 
-1. Press the **Home** or **Smart Hub** button on your remote  
-2. Go to **Apps**  
-3. Enter **12345** using your remote  
-4. In the Developer Mode popup:
-   - Toggle **Developer Mode ON**
-   - Enter your PC’s local IP address (find it using `ipconfig /all`)
-5. Restart the TV
-> In some cases, the SDB port remains closed until you completely power off the TV — unplug it from the socket, wait 10 seconds, and then plug it back in.
+#### Steps to Enable Developer Mode
 
+1. **Open the Apps menu**
+   - Press the **Home** or **Smart Hub** button on your remote
+   - Navigate to **Apps**
+
+2. **Access Developer Mode settings**
+   - Enter **12345** using your remote's number pad
+   - If your remote doesn't have number buttons, press the **123** button and type **12345** on the TV screen
+
+3. **Configure Developer Mode**
+   - Toggle **Developer Mode** to **ON**
+   - Enter your computer's local IP address
+     - **Windows**: Open Command Prompt and run `ipconfig` (look for "IPv4 Address")
+     - **Mac/Linux**: Open Terminal and run `ifconfig` or `ip addr`
+
+4. **Restart your TV**
+   - Use the TV's power menu to restart
+
+> **⚠️ Troubleshooting Tip**  
+> If the connection fails after restarting, try a **full power cycle**: Unplug your TV from the power outlet, wait 10–15 seconds, then plug it back in. This ensures the SDB port opens properly.
+
+#### What is my local IP address?
+Your local IP address typically looks like `192.168.X.X` or `10.0.X.X`. Make sure you're using your computer's IP address on the same network as your TV.
