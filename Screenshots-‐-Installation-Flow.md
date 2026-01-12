@@ -1,4 +1,4 @@
-# 🖼️ Installer Walkthrough & Screenshots
+# 🖼️ Installer Walkthrough
 
 This page shows the full Jellyfin 2 Samsung installation flow.
 
