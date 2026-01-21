@@ -37,7 +37,26 @@ The installer can:
 ## 📝 Jellyfin Configuration
 
 Preconfigure Jellyfin so no setup is needed on the TV.
-(Write out the option -TODO)
+**Server settings**
+ - Input mode;
+   - Server IP -> IP : Port ex: http(s)://192.168.1.12:8096
+   - Server IP -> IP : Port : Path ex: http(s)://192.168.1.12:8096/Jellyfin
+   - Server URL -> Full Url ex: https(s)://my.jellyfin.eu
+
+ - Server Status: Tests connection between tool and Jellyfin Server
+
+**Auto-Login settings**
+ - Username: Your Jellyfin username
+ - Password: Your Jellyfin password
+ - Server Status: Validates the credentials at your Jellyfin server and fetches the users
+ - Select user(s) to update:  choose the users you want to set Auto Login for
+
+**Advanced settings**
+ - Enable TV Debug: Creates a WebSocket connection between the Jellyfin app on the TV and the Jellyfin2Samsung Client on the laptop.
+   - Open TV Log: Opens a console view where you can see see the actual errors, warnings and info messages originating from your TV app.
+ - Download Jellyfin plugins: Download the plugins from your Jellyfin server and modifies them so they work on your Samsung TV.
+ - Fix YouTube Plugin (Error 153): Fixes the YouTube Trailers on Jellyfin Samsung app, but requires an additional Docker container;
+  - Run [YouTube (Download/Stream) TV Service](https://github.com/Jellyfin2Samsung/yt-dlp-tv) docker container and set the IP in Jellyfin2Samsung tool
 
 ---
 
