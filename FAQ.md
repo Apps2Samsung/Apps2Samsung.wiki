@@ -52,6 +52,12 @@ While the application is created with Jellyfin in mind it is possible to side lo
 
 ---
 
+## 🛠️ How to Update the Jellyfin App on Your TV
+
+If you installed the app with the installer, you can simply follow the same installation instructions and tap the installation button again.
+
+If you installed the app through other means, updating it with the installer will not work due to mismatching certificates.
+
 ### 🧭 How to Enable Developer Mode on Your TV
 
 #### Steps to Enable Developer Mode
