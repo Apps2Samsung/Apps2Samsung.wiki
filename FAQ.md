@@ -11,6 +11,8 @@ Wait 15-30 minutes before attempting to generate certificates again
 Avoid repeatedly retrying - this will only extend the rate limit period
 If the issue persists after waiting, try again the next day
 
+Or create a GitHub account and use the GitHub Token setting
+
 ### ❌ Installation failed: TV Name could not be found
 
 This error usually occurs when the TV is not properly detected during the installation process. Try the following steps:
