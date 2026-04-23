@@ -4,6 +4,10 @@ Welcome to the FAQ section! Below you'll find answers to common questions.
 
 ---
 
+### ❌ IP is in reversed order on the TV
+Your TV is setup in Left-to-Right reading, you filled in the host IP as: 192.168.1.2 Samsung converted it to 2.1.168.192.
+Please re-enable developer mode and type your local IP in reversed order. (ex: 192.168.1.2 → 2.1.168.192)
+
 ### ❌ Response status code does not indicate success: 403 (rate limit exceeded)
 This are Github rate limits. Try the following:
 
