@@ -14,7 +14,9 @@ The **⋯** menu at the top right has **Rescan for TVs**, **Add TV by IP…**, *
 
 ![The More menu on the Install tab](images/03-more-menu.png)
 
-If the TV is not ready, the card says why: Developer Mode is off, Host PC IP points at another device, or the TV needs a restart. The built-in guide shows the steps and checks the TV again every few seconds. See [How to enable Developer Mode](./FAQ#-how-to-enable-developer-mode-on-your-tv).
+If the TV is not ready, the card says why: Developer Mode is off, Host PC IP points at another device, or the TV needs a restart. Press **Fix Developer Mode** on the card and the built-in guide shows the steps, with the IP address to enter, and checks the TV again every few seconds. See [How to enable Developer Mode](./FAQ#-how-to-enable-developer-mode-on-your-tv).
+
+<img src="images/phone-not-ready.png" width="270" alt="A TV with Developer Mode off, on the phone"> <img src="images/phone-dev-mode-guide.png" width="270" alt="The Developer Mode guide, on the phone">
 
 ## 2. Pick an app
 
@@ -67,6 +69,16 @@ A remote control for the TV: navigation, OK, Back, Home, volume, channels, playb
 Certificate and install options, your own sources, language, backup and logs, and the settings that are built into an app such as Jellyfin. All of it is on the [Settings and app customization](./Configuration) page.
 
 ![The Settings tab, section Installing](images/07-settings.png)
+
+## On the phone
+
+The Android and iPhone apps have the same five tabs at the bottom of the screen.
+
+<img src="images/phone-install.png" width="270" alt="Install tab on the phone"> <img src="images/phone-app-sheet.png" width="270" alt="An app's sheet on the phone"> <img src="images/phone-on-the-tv.png" width="270" alt="On the TV on the phone">
+
+<img src="images/phone-settings.png" width="270" alt="Settings on the phone"> <img src="images/phone-jellyfin.png" width="270" alt="Jellyfin server settings on the phone">
+
+The phone has no plugin step for Jellyfin: its Jellyfin page sets the server, auto-login, the YouTube fix and custom CSS.
 
 ## TV information and TV toolbox
 

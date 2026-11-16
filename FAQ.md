@@ -4,7 +4,9 @@
 
 ### 🧭 How to Enable Developer Mode on Your TV
 
-The app has this guide built in: when a TV is not ready, it shows which step is missing and checks the TV again every few seconds.
+The app has this guide built in: when a TV is not ready, press **Fix Developer Mode** on the TV card. It shows which step is missing and checks the TV again every few seconds.
+
+<img src="images/phone-not-ready.png" width="270" alt="A TV with Developer Mode off"> <img src="images/phone-dev-mode-guide.png" width="270" alt="The Developer Mode guide">
 
 1. **Open Apps on the TV.** Press the Home button, then go to Apps.
    - **Tizen 10:** in Apps, scroll down to **App Settings** first, then type the code there.
