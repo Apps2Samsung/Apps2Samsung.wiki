@@ -2,19 +2,27 @@
 
 The screens of Apps2Samsung in the order you meet them. The desktop app has five tabs: **Install**, **On the TV**, **TV-Store**, **Remote** and **Settings**. The phone app has the same screens in a layout that fits a phone.
 
-<!-- screenshots: the pictures on this page are being replaced, the old ones showed version 2 -->
+The pictures show the desktop app, version 3.3.1, connected to a Tizen 10 TV emulator.
 
 ## 1. Pick the TV
 
-When the app starts it scans your network for Samsung TVs. The TV card at the top shows the TV it found and whether it is ready for an install. Its menu has **Change TV**, **Rescan for TVs**, **Add TV by IP…**, **TV information** and **TV toolbox**.
+When the app starts it scans your network for Samsung TVs. The TV card at the top shows the TV it found and whether it is ready for an install. Click the TV at the top left to choose another one or to enter an IP address by hand.
+
+![The Install tab with the TV card and the catalog](images/01-install.png)
+
+The **⋯** menu at the top right has **Rescan for TVs**, **Add TV by IP…**, **TV information** and **TV toolbox**, and the switches for which apps the catalog shows.
+
+![The More menu on the Install tab](images/03-more-menu.png)
 
 If the TV is not ready, the card says why: Developer Mode is off, Host PC IP points at another device, or the TV needs a restart. The built-in guide shows the steps and checks the TV again every few seconds. See [How to enable Developer Mode](./FAQ#-how-to-enable-developer-mode-on-your-tv).
 
 ## 2. Pick an app
 
-The **Install** tab lists the catalog: Jellyfin and its builds, Moonfin, Litefin, TizenTube, and the community apps, with a search box and categories. Badges tell you what an app does: `18+`, `root`, `self-updating`, `closed source`. Apps marked adult-only or root stay hidden until you turn them on in the menu on this tab.
+The **Install** tab lists the catalog: Jellyfin and its builds, Moonfin, Litefin, TizenTube, and the community apps, with a search box and categories. Badges tell you what an app does: `18+`, `root`, `self-updating`, `closed source`. Adult-only apps stay hidden until you turn them on in the **⋯** menu. Root and closed-source apps can be hidden there.
 
 Click an app for its description, the files it offers and the Tizen version each needs. An app with several builds, such as Jellyfin, lets you pick the one for your server and TV.
+
+![The detail window of an app, with its builds](images/02-app-detail.png)
 
 **Install a file…** installs a `.wgt` or `.tpk` of your own.
 
@@ -38,6 +46,8 @@ Lists what is installed on the TV, with the catalog's version next to each app.
 - **Restore apps…** installs a saved app list again, on this TV or another one. **Save this app list to a file…** keeps one.
 - **Remove leftover…** clears a partial install by its package id.
 
+![On the TV: the installed apps, with an update waiting](images/04-on-the-tv.png)
+
 ## 5. TV-Store
 
 [TV-Store](https://github.com/Apps2Samsung/TV-Store) is the catalog on the TV itself. This tab checks the TV's setup and has three actions:
@@ -50,13 +60,17 @@ Lists what is installed on the TV, with the catalog's version next to each app.
 
 A remote control for the TV: navigation, OK, Back, Home, volume, channels, playback, number keys and power. You can type on the TV from your keyboard, also into apps that draw their own keyboard, such as YouTube. This works without Developer Mode. The TV asks whether it allows the connection.
 
+![The Remote tab](images/06-remote.png)
+
 ## 7. Settings
 
 Certificate and install options, your own sources, language, backup and logs, and the settings that are built into an app such as Jellyfin. All of it is on the [Settings and app customization](./Configuration) page.
 
+![The Settings tab, section Installing](images/07-settings.png)
+
 ## TV information and TV toolbox
 
-Both are in the TV card's menu.
+Both are in the **⋯** menu on the Install tab.
 
 - **TV information** shows the model, Tizen version, device ID (DUID) and Developer Mode state.
 - **TV toolbox** is for a TV you own: open any app by its ID, hidden ones included, sign a package without installing it, clear leftover package files from the TV, and send service-menu key combinations. Some of it uses a small debug agent that the app installs on the TV.

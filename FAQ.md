@@ -84,7 +84,7 @@ GitHub limits how often an anonymous client may ask for releases. Wait 15 to 30 
 1. The TV is on, not in standby.
 2. The TV and this device are on the same network. A guest network or a VPN on this device often blocks it.
 3. Developer Mode is on and Host PC IP is this device's address.
-4. Add the TV by its address with **Add TV by IP…** in the TV menu.
+4. Add the TV by its address: **Add TV by IP…** in the **⋯** menu on the Install tab.
 
 On an iPhone, allow **Local Network** access for Apps2Samsung in the iOS settings.
 
