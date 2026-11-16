@@ -1,92 +1,97 @@
-# ❓ Frequently Asked Questions
+# FAQ
 
-Welcome to the FAQ section! Below you'll find answers to common questions.
-
----
-
-### ❌ IP is in reversed order on the TV
-Your TV is setup in Left-to-Right reading, you filled in the host IP as: 192.168.1.2 Samsung converted it to 2.1.168.192.
-Please re-enable developer mode and type your local IP in reversed order. (ex: 192.168.1.2 → 2.1.168.192)
-
-### ❌ Response status code does not indicate success: 403 (rate limit exceeded)
-This are Github rate limits. Try the following:
-
-Wait 15-30 minutes before attempting to generate certificates again
-Avoid repeatedly retrying - this will only extend the rate limit period
-If the issue persists after waiting, try again the next day
-
-Or create a GitHub account and use the GitHub Token setting
-
-### ❌ Installation failed: TV Name could not be found
-
-This error usually occurs when the TV is not properly detected during the installation process. Try the following steps:
-
-1. **Ensure the TV is turned on.**
-2. **Make sure the TV is connected to the same network** as your PC.
-3. **Verify developer mode is enabled.**
-4. **Verify the developer mode settings, Host IP needs to match your PC local ip.** 
-
-
-### ❌ Installation failed: Author certificate not match
-
-This error usually occurs when there is already a Jellyfin app installed on the TV. Try the following steps:
-
-1. **Find the Jellyfin App op the TV**
-2. **Highlight the Jellyfin app**
-3. **Press and hold the enter button, until the menu appears**
-4. **Remove / Delete the app from your TV**
-
----
-
-### 🔐 Do I need a Samsung developer account?
-
-Yes, if you're installing on a Samsung Tizen TV with Tizen 7 or up in developer mode.  
-You can sign up [here](https://v3.account.samsung.com/dashboard/intro).
-
----
-
-### 🔁 Re-use certificates?
-
-Can I reuse my already created certificates?
-Yes, If the application is able to find the existing certificates and it's not expired you can re-use them in the signing process
-
----
-
-### ⛖ Only Jellyfin?
-
-While the application is created with Jellyfin in mind it is possible to side load different WGT files, check out the [Settings page](https://github.com/PatrickSt1991/Samsung-Jellyfin-Installer?tab=readme-ov-file#%EF%B8%8F-settings)  
-
----
-
-## 🛠️ How to Update the Jellyfin App on Your TV
-
-If you installed the app with the installer, you can simply follow the same installation instructions and tap the installation button again.
-
-If you installed the app through other means, updating it with the installer will not work due to mismatching certificates.
+## Developer Mode
 
 ### 🧭 How to Enable Developer Mode on Your TV
 
-#### Steps to Enable Developer Mode
+The app has this guide built in: when a TV is not ready, it shows which step is missing and checks the TV again every few seconds.
 
-1. **Open the Apps menu**
-   - Press the **Home** or **Smart Hub** button on your remote
-   - Navigate to **Apps**
+1. **Open Apps on the TV.** Press the Home button, then go to Apps.
+   - **Tizen 10:** in Apps, scroll down to **App Settings** first, then type the code there.
+2. **Type 1 2 3 4 5.** Use the number keys, or the on-screen number pad on a remote without them (the **123** button).
+3. **Switch Developer Mode on** in the window that opens.
+4. **Enter the IP address of the device that runs Apps2Samsung** in **Host PC IP**, then OK. The app shows this address in its guide.
+5. **Restart the TV.** Hold the power button until the logo shows, or unplug the TV for 30 seconds.
 
-2. **Access Developer Mode settings**
-   - Enter **12345** using your remote's number pad
-   - If your remote doesn't have number buttons, press the **123** button and type **12345** on the TV screen
+If the TV still does not accept installs after the restart, unplug it for a minute or two and try again. A TV that only went to standby has not restarted.
 
-3. **Configure Developer Mode**
-   - Toggle **Developer Mode** to **ON**
-   - Enter your computer's local IP address
-     - **Windows**: Open Command Prompt and run `ipconfig` (look for "IPv4 Address")
-     - **Mac/Linux**: Open Terminal and run `ifconfig` or `ip addr`
+### What is my local IP address?
 
-4. **Restart your TV**
-   - Use the TV's power menu to restart
+It usually looks like `192.168.x.x` or `10.0.x.x`. The app shows the one it uses, and you can change it under Settings > Advanced > Local IP.
 
-> **⚠️ Troubleshooting Tip**  
-> If the connection fails after restarting, try a **full power cycle**: Unplug your TV from the power outlet, wait 10–15 seconds, then plug it back in. This ensures the SDB port opens properly.
+- **Windows:** `ipconfig` in a Command Prompt, the line "IPv4 Address".
+- **macOS and Linux:** `ip addr` or `ifconfig` in a terminal.
+- **Phone:** the Wi-Fi details in the phone's settings.
 
-#### What is my local IP address?
-Your local IP address typically looks like `192.168.X.X` or `10.0.X.X`. Make sure you're using your computer's IP address on the same network as your TV.
+The TV and the device that runs Apps2Samsung have to be on the same network.
+
+### The IP is in reversed order on the TV
+
+Some TVs set to a right-to-left language store the address back to front: you typed `192.168.1.2` and the TV shows `2.1.168.192`. Turn Developer Mode off and on again and type your IP in reversed order. Settings > Language has "Reverse IP (for Arabic/Hebrew)" for the app's side of this.
+
+### Host PC IP is 127.0.0.1
+
+That is how a TV is set up for [TV-Store](https://github.com/Apps2Samsung/TV-Store) or for an app that runs as root. Apps2Samsung then reaches the TV through TV-Store's relay. On the TV, open TV-Store, go to Settings and turn on "Connect from Apps2Samsung". TV-Store has to be open on the TV while Apps2Samsung installs.
+
+Without TV-Store, set Host PC IP back to your device's address and restart the TV.
+
+### "Could not read a valid TV DUID"
+
+Developer Mode is on, but the TV's developer connection did not answer properly. Check that Host PC IP is this device's address, restart the TV fully, and update Apps2Samsung: from 3.3.1-beta on it reads the answer of some 2024 Tizen 8 models that older versions tripped over.
+
+## Certificates
+
+### Do I need a Samsung account?
+
+For a **Samsung certificate**, yes. It is made for your TV with your Samsung account and every TV accepts it. You sign in once, the certificate is saved and reused. You can make an account [here](https://v3.account.samsung.com/dashboard/intro).
+
+A **Tizen certificate** needs no account: it is made on your device. Some TVs accept it, others refuse it and say so. Choose it under Settings > Installing > Signing.
+
+### Can I reuse a certificate?
+
+Yes. The app reuses the saved certificate as long as it covers the TV and has not expired. To use it on another device, export it under Settings > Backup and diagnostics and import it there. One certificate can cover several TVs: add their device IDs under Settings > Advanced > Extra TV device IDs before the certificate is made.
+
+### "Author certificate not match"
+
+The app on the TV was signed with a different certificate than the one you install with now, for example because it was installed from another computer. Remove the app from the TV first (the app offers this, or use On the TV > Uninstall), then install again. Removing an app also removes its data on the TV.
+
+### The Samsung sign-in page says "Access denied"
+
+Firefox with strict tracking protection is refused by Samsung's sign-in page. Use the "copy sign-in link" button in the certificate window and open the link in another browser.
+
+## Installing and updating
+
+### How do I update an app on the TV?
+
+Open **On the TV**. Every installed app shows the catalog's version next to its own, with an **Update** button when there is a newer one, and **Update all** for everything at once. Updating with the same certificate keeps the app's settings and sign-in, unless Settings > Installing > "Uninstall installed version first" is on.
+
+### How do I update Jellyfin?
+
+Every Jellyfin build reports version 0.1.0 to the TV, so from 3.3.1-beta on the app compares the jellyfin-web version inside the build instead. A Jellyfin that was installed with an older Apps2Samsung, or from another device, shows "Version on the TV not known". Install it once more and it is tracked from then on.
+
+Plugins, your server address and custom CSS are built into the app at install time. To pick up a newer plugin version from your server, install Jellyfin again from the desktop app.
+
+### Can I install my own app?
+
+Yes: **Install a file…** on the Install tab takes any `.wgt` or `.tpk`. You can also add a GitHub repository, a release, a direct link or a `.json` feed as a source under Settings > Installing > Your sources. Its apps then sit in the catalog.
+
+### "403 (rate limit exceeded)"
+
+GitHub limits how often an anonymous client may ask for releases. Wait 15 to 30 minutes, or add a GitHub token under Settings > Advanced > GitHub Token (PAT).
+
+### The TV is not found
+
+1. The TV is on, not in standby.
+2. The TV and this device are on the same network. A guest network or a VPN on this device often blocks it.
+3. Developer Mode is on and Host PC IP is this device's address.
+4. Add the TV by its address with **Add TV by IP…** in the TV menu.
+
+On an iPhone, allow **Local Network** access for Apps2Samsung in the iOS settings.
+
+### Which TVs are supported?
+
+Samsung devices that run Tizen: TVs from 2015 on, projectors and smart monitors. TVs from before 2015 (Orsay) are not supported. Plugins for Jellyfin need Tizen 4 or newer.
+
+## Something else
+
+Ask in [Discussions](https://github.com/Apps2Samsung/Apps2Samsung/discussions) or on [Discord](https://discord.gg/7mga3zh8Cv). For a bug, open an [issue](https://github.com/Apps2Samsung/Apps2Samsung/issues) with the log from Settings > Backup and diagnostics > View debug log.

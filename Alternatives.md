@@ -1,6 +1,8 @@
-# Alternatives to This Application
+# Other ways to install
 
-If you’re looking for other ways to install and run **Jellyfin** on your **Samsung TV (Tizen OS)**, here are two solid community-supported alternatives.
+If Apps2Samsung does not fit, these are two community-supported ways to get **Jellyfin** on a **Samsung TV (Tizen)** without it.
+
+Looking for installs without a computer or phone? [TV-Store](https://github.com/Apps2Samsung/TV-Store) does that with the Apps2Samsung catalog, after one setup from Apps2Samsung.
 
 ---
 

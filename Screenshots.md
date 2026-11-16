@@ -1,153 +1,62 @@
-# 🖼️ Installer Walkthrough
+# Walkthrough
 
-This page walks you through the **entire Jellyfin 2 Samsung installation process**, from launching the installer to configuring advanced settings.
+The screens of Apps2Samsung in the order you meet them. The desktop app has five tabs: **Install**, **On the TV**, **TV-Store**, **Remote** and **Settings**. The phone app has the same screens in a layout that fits a phone.
 
-If you prefer a visual guide, you’re in the right place.
+<!-- screenshots: the pictures on this page are being replaced, the old ones showed version 2 -->
 
----
+## 1. Pick the TV
 
-## 🚀 Installation Flow
+When the app starts it scans your network for Samsung TVs. The TV card at the top shows the TV it found and whether it is ready for an install. Its menu has **Change TV**, **Rescan for TVs**, **Add TV by IP…**, **TV information** and **TV toolbox**.
 
-### 1️⃣ Launch the Tool
+If the TV is not ready, the card says why: Developer Mode is off, Host PC IP points at another device, or the TV needs a restart. The built-in guide shows the steps and checks the TV again every few seconds. See [How to enable Developer Mode](./FAQ#-how-to-enable-developer-mode-on-your-tv).
 
-When you start the installer, it automatically scans your local network for compatible Samsung TVs.
+## 2. Pick an app
 
-<img width="582" height="442" alt="image" src="https://github.com/user-attachments/assets/b161bacc-2bc6-46f5-b5a3-94662c075a54" />
+The **Install** tab lists the catalog: Jellyfin and its builds, Moonfin, Litefin, TizenTube, and the community apps, with a search box and categories. Badges tell you what an app does: `18+`, `root`, `self-updating`, `closed source`. Apps marked adult-only or root stay hidden until you turn them on in the menu on this tab.
 
----
+Click an app for its description, the files it offers and the Tizen version each needs. An app with several builds, such as Jellyfin, lets you pick the one for your server and TV.
 
-### 2️⃣ Select Release
+**Install a file…** installs a `.wgt` or `.tpk` of your own.
 
-Choose the **release** you want to install.
+## 3. Install
 
-<img width="582" height="442" alt="image" src="https://github.com/user-attachments/assets/bbc6cbb8-0a93-4451-b297-7602016cb560" />
+Press Install. The app downloads the package, applies your settings to it, signs it and sends it to the TV. A list of steps shows where it is.
 
----
+The first time, a browser window opens to sign in to Samsung. That makes the signing certificate, which is saved and reused. With a Tizen certificate (Settings > Installing) there is no sign-in at all.
 
-### 3️⃣ Pick a Version
+Apps that need something from you (an API key, a server address) ask for it in a short form before the install starts.
 
-Select the specific Jellyfin version you want to install on your TV.
+When it is done the app opens on the TV, if "Open the app when done" is on.
 
-<img width="582" height="442" alt="image" src="https://github.com/user-attachments/assets/02f34ba8-d9b1-4246-8607-ee5388d25453" />
+## 4. On the TV
 
----
+Lists what is installed on the TV, with the catalog's version next to each app.
 
-### 4️⃣ Select Your TV
+- **Update** on an app with a newer version, **Update all** for every one of them.
+- **Open**, **Stop** and **Uninstall**.
+- **Debug** starts the app in debug mode and opens a console on it.
+- **Restore apps…** installs a saved app list again, on this TV or another one. **Save this app list to a file…** keeps one.
+- **Remove leftover…** clears a partial install by its package id.
 
-Detected Samsung TVs will appear automatically.  
-If your TV is not found, you can manually enter its IP address.
+## 5. TV-Store
 
-<img width="582" height="442" alt="image" src="https://github.com/user-attachments/assets/ab0ec384-e176-495f-a4c8-22bc0eee7a73" />
+[TV-Store](https://github.com/Apps2Samsung/TV-Store) is the catalog on the TV itself. This tab checks the TV's setup and has three actions:
 
-<img width="420" alt="Manual IP Entry" src="https://github.com/user-attachments/assets/88a975b9-e590-4c46-93ac-838f728bdb72" />
+- **Arm TV-Store** hands your signing certificate to TV-Store once. After that the TV signs and installs apps on its own.
+- **Send sources to TV** lets TV-Store list your signed repositories.
+- **Send a package** puts a `.wgt` or `.tpk` of your own on the TV's screen, to install there.
 
----
+## 6. Remote
 
-### 5️⃣ Installation in Progress
+A remote control for the TV: navigation, OK, Back, Home, volume, channels, playback, number keys and power. You can type on the TV from your keyboard, also into apps that draw their own keyboard, such as YouTube. This works without Developer Mode. The TV asks whether it allows the connection.
 
-Once started, the installer takes care of everything:
+## 7. Settings
 
-- Certificate handling
-- App signing
-- Deployment to your TV
+Certificate and install options, your own sources, language, backup and logs, and the settings that are built into an app such as Jellyfin. All of it is on the [Settings and app customization](./Configuration) page.
 
-<img width="582" height="442" alt="image" src="https://github.com/user-attachments/assets/353bb792-d7fb-4d0b-bfe5-dbcb9a0df41e" />
+## TV information and TV toolbox
 
----
+Both are in the TV card's menu.
 
-## 🔐 Certificate Login (Only When Required)
-
-A Samsung account is **only required** when a new certificate must be generated  
-(for example, when installing modified packages or enabling plugins).
-
-<img width="400" alt="Samsung Login Email" src="https://github.com/user-attachments/assets/b32a5873-a9d5-4f1e-9266-69f33961917f" />
-<img width="400" alt="Samsung Login Password" src="https://github.com/user-attachments/assets/9ad45a0a-f091-4eb6-94e8-eb0f381816d2" />
-
----
-
-## ⚙️ Application Settings
-
-<img height="520" alt="image" src="https://github.com/user-attachments/assets/b6662bc8-9841-4c93-8f64-348215d5ea9b" />
-
-These settings control how the installer behaves and how Jellyfin is installed on your TV.  
-Most users can safely leave the defaults unchanged.
-
----
-
-### 🌐 Interface
-
-- **Language**  
-  Select the installer interface language.
-
----
-
-### 🔐 Certificates & Security
-
-- **Certificate**  
-  Choose the certificate used to sign and install packages.
-- **Force new certificate**  
-  Generates a new Samsung certificate if required.
-
----
-
-### 📡 Network & TV Connection
-
-- **Local IP**  
-  Used when enabling Developer Mode on the TV.
-- **Right-to-left reading**  
-  Reverses the IP address for Arabic / Hebrew locales.
-
----
-
-### 📦 Installation Behavior
-
-- **Overwrite existing version**  
-  Attempts to overwrite an already installed app.
-- **Open after installation**  
-  Automatically launches Jellyfin on the TV once installation finishes.
-- **Preserve WGT file**  
-  Keeps the downloaded or modified `.wgt` file (useful for debugging).
-
----
-
-## 🖥️ Jellyfin Configuration Screens
-
-These settings allow you to **preconfigure Jellyfin** before it is installed on the TV, so no setup is required afterward.
-
----
-
-### 🗄️ Server Settings
-
-Configure the Jellyfin server connection, users, and plugin handling.
-
-<img height="520" alt="image" src="https://github.com/user-attachments/assets/106efa81-2164-4de6-8742-b798ce904267" />
-
----
-
-### ▶️ Playback Settings
-
-Control playback behavior, subtitles, audio preferences, and user experience.
-
-<img height="520" alt="image" src="https://github.com/user-attachments/assets/e3fdbabb-60e5-4dfd-a8e8-78cbd10641e3" />
-
----
-
-### 🎨 CSS Style
-
-Apply custom CSS styling to the Jellyfin interface on your TV.
-
-<img height="520" alt="image" src="https://github.com/user-attachments/assets/f737c7f1-1b36-416f-a3ff-07d45c554d0e" />
-
----
-
-## ✅ What Happens Next?
-
-Once installation finishes:
-
-- Jellyfin appears on your Samsung TV
-- The app can launch automatically
-- Configuration is already applied (if enabled)
-
-<img width="526" height="286" alt="Screenshot 2026-01-17 200539" src="https://github.com/user-attachments/assets/4168d77b-042d-4668-b272-d6f6c3ecbeb9" />
-
-You’re ready to start streaming 🎬
+- **TV information** shows the model, Tizen version, device ID (DUID) and Developer Mode state.
+- **TV toolbox** is for a TV you own: open any app by its ID, hidden ones included, sign a package without installing it, clear leftover package files from the TV, and send service-menu key combinations. Some of it uses a small debug agent that the app installs on the TV.
