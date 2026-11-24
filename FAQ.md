@@ -94,6 +94,14 @@ On an iPhone, allow **Local Network** access for Apps2Samsung in the iOS setting
 
 Samsung devices that run Tizen: TVs from 2015 on, projectors and smart monitors. TVs from before 2015 (Orsay) are not supported. Plugins for Jellyfin need Tizen 4 or newer.
 
+## The app itself
+
+### Windows Smart App Control blocks Apps2Samsung
+
+Windows 11 with Smart App Control on refuses programs that are not signed, and Apps2Samsung is not signed yet. There is no "run anyway" button. Signing is on its way, see the [code signing policy](https://github.com/Apps2Samsung/Apps2Samsung/blob/HEAD/CODE_SIGNING_POLICY.md).
+
+Until then the only way to start the app on such a PC is to turn Smart App Control off: **Windows Security > App & browser control > Smart App Control settings > Off**. Think before you do: on many Windows 11 builds it cannot be turned back on without resetting Windows.
+
 ## Something else
 
 Ask in [Discussions](https://github.com/Apps2Samsung/Apps2Samsung/discussions) or on [Discord](https://discord.gg/7mga3zh8Cv). For a bug, open an [issue](https://github.com/Apps2Samsung/Apps2Samsung/issues) with the log from Settings > Backup and diagnostics > View debug log.
